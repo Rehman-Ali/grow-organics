@@ -1,0 +1,1811 @@
+{
+  "settings": {
+    "business": "Grow Organics",
+    "currency": "PKR",
+    "phone": "03176950388",
+    "address": "Toba Tek Singh, Pakistan"
+  },
+  "products": [
+    {
+      "id": "p1",
+      "name": "Vermicompost",
+      "category": "Organic Fertilizer",
+      "unit": "bag",
+      "bagSize": 50,
+      "price": 2000,
+      "stock": 14,
+      "minStock": 30
+    },
+    {
+      "id": "mxmh64wzsg9vs",
+      "name": "Enriched Vermicompost",
+      "category": "Organic Fertilizer",
+      "unit": "bag",
+      "bagSize": 50,
+      "price": 2500,
+      "stock": 0,
+      "minStock": 10
+    },
+    {
+      "id": "mxmh6zrh99spn",
+      "name": "BOP",
+      "category": "Organic Fertilizer",
+      "unit": "bag",
+      "bagSize": 50,
+      "price": 3000,
+      "stock": 0,
+      "minStock": 10,
+      "cost": 2500
+    },
+    {
+      "id": "mxmh9xwnkdeem",
+      "name": "Vermiwash",
+      "category": "Organic Pesticide",
+      "unit": "litre",
+      "bagSize": 5,
+      "price": 1500,
+      "stock": 0,
+      "minStock": 10,
+      "inventoryActive": true
+    }
+  ],
+  "customers": [
+    {
+      "id": "mxmf8wo4idy43",
+      "name": "PT Waheed",
+      "phone": "03338921290",
+      "city": "Muridwala",
+      "address": "Chak no 296"
+    },
+    {
+      "id": "mxmfin8accd1l",
+      "name": "Mohsin Javed",
+      "phone": "03008431105",
+      "city": "Pirmahal",
+      "address": "Chak no 319"
+    },
+    {
+      "id": "mxmfl77pq53kf",
+      "name": "Muhammad Shakeel",
+      "phone": "03151706462",
+      "city": "Khekha Bangla",
+      "address": "Chak no 347GB"
+    },
+    {
+      "id": "mxmfma3ojuwf0",
+      "name": "Haq Nawaz",
+      "phone": "03437072566",
+      "city": "Toba Tek Singh",
+      "address": "Chak no 388JB"
+    },
+    {
+      "id": "mxmfnl1tsiacj",
+      "name": "Amir Noal",
+      "phone": "03146249244",
+      "city": "Toba Tek Singh",
+      "address": "Chak no 388JB"
+    },
+    {
+      "id": "mxmfovn7n8hmk",
+      "name": "Muhammad Imtiaz",
+      "phone": "03350775024",
+      "city": "Toba Tek Singh",
+      "address": "Chak no 38JB"
+    },
+    {
+      "id": "mxmfpeqvqdwvq",
+      "name": "Shani 22",
+      "phone": "",
+      "city": "",
+      "address": ""
+    },
+    {
+      "id": "mxmfpkypef7pc",
+      "name": "Jeeru Noal",
+      "phone": "",
+      "city": "",
+      "address": ""
+    },
+    {
+      "id": "mxmfpu36r1uv6",
+      "name": "Imran Noal",
+      "phone": "",
+      "city": "",
+      "address": ""
+    },
+    {
+      "id": "mxmfqqt9bdvwb",
+      "name": "Muhammad Amaar",
+      "phone": "03338388383",
+      "city": "Toba Tek Singh",
+      "address": "Chak no 477JB"
+    },
+    {
+      "id": "mxmfs36nvp3r5",
+      "name": "Muhammad Aslam",
+      "phone": "03466404576",
+      "city": "Rajana",
+      "address": "Chak no 284GB"
+    },
+    {
+      "id": "mxmftlyo9a8tm",
+      "name": "Muhammad Awais Sialvi",
+      "phone": "03327267321",
+      "city": "Toba Tek Singh",
+      "address": ""
+    },
+    {
+      "id": "mxmfuezmjvrge",
+      "name": "Salman ul Haq",
+      "phone": "03036299302",
+      "city": "Toba Tek Singh",
+      "address": "Chak no 388JB"
+    },
+    {
+      "id": "mxmfv9o3y3qkc",
+      "name": "Adnan 12 Rari",
+      "phone": "03421250388",
+      "city": "Toba Tek Singh",
+      "address": "Chak no 388JB"
+    },
+    {
+      "id": "mxmfwk547d3iq",
+      "name": "Muhammad Saeed Ghani",
+      "phone": "03008790700",
+      "city": "Toba Tek Singh",
+      "address": "Chak no 390JB"
+    },
+    {
+      "id": "mxmfxvqe5f94j",
+      "name": "Zeeshan Obaid Agriculture",
+      "phone": "03008347347",
+      "city": "Toba Tek Singh",
+      "address": "Agriculture Office"
+    },
+    {
+      "id": "mxmfyyc05lht3",
+      "name": "Waseem Waheed",
+      "phone": "03087243206",
+      "city": "Toba Tek Singh",
+      "address": "Chak no 388JB"
+    },
+    {
+      "id": "mxmfzlwapbq8h",
+      "name": "Muhammad Rizwan Chaki",
+      "phone": "",
+      "city": "Toba Tek Singh",
+      "address": "Chak no 388JB"
+    },
+    {
+      "id": "mxmg1lgkmuhhf",
+      "name": "Muhammad Murad",
+      "phone": "03133987388",
+      "city": "Toba Tek Singh",
+      "address": "Chak no 388JB"
+    },
+    {
+      "id": "mxmg2zomuci1c",
+      "name": "Qalandra 9 Bahaar",
+      "phone": "03455146280",
+      "city": "Jhang",
+      "address": "Choki Roran Wali"
+    },
+    {
+      "id": "mxnfzrtqko8kc",
+      "name": "Fatima Noor MG",
+      "phone": "03010341133",
+      "city": "Multan",
+      "address": "Mehmood Group Multan"
+    },
+    {
+      "id": "mxosz6ydqkkvv",
+      "name": "Dr Arshad",
+      "phone": "03190580380",
+      "city": "Toba Tek Singh",
+      "address": "Chak no 380JB Talli/TobaTekSingh"
+    }
+  ],
+  "sales": [
+    {
+      "id": "mxmfbhi3j14tq",
+      "invoice": "INV-1001",
+      "date": "2026-10-20",
+      "createdAt": "2026-12-13T22:36:53.211Z",
+      "customerId": "mxmf8wo4idy43",
+      "productId": "p1",
+      "qty": 30,
+      "rate": 2000,
+      "total": 60000,
+      "paid": 0,
+      "initialPaid": 0,
+      "advanceApplied": 0,
+      "advanceApplications": [],
+      "due": "",
+      "status": "Partial"
+    },
+    {
+      "id": "mxmg41ka1di6e",
+      "invoice": "INV-1002",
+      "date": "2026-10-02",
+      "createdAt": "2026-12-13T22:59:05.578Z",
+      "customerId": "mxmfovn7n8hmk",
+      "productId": "p1",
+      "qty": 1,
+      "rate": 2000,
+      "total": 2000,
+      "paid": 0,
+      "initialPaid": 0,
+      "advanceApplied": 0,
+      "advanceApplications": [],
+      "due": "",
+      "status": "Partial"
+    },
+    {
+      "id": "mxmg6twv6rkmg",
+      "invoice": "INV-1003",
+      "date": "2026-10-02",
+      "createdAt": "2026-12-13T23:01:15.631Z",
+      "customerId": "mxmfin8accd1l",
+      "productId": "p1",
+      "qty": 4,
+      "rate": 1600,
+      "total": 6400,
+      "paid": 6400,
+      "initialPaid": 6400,
+      "advanceApplied": 0,
+      "advanceApplications": [],
+      "due": "",
+      "status": "Paid"
+    },
+    {
+      "id": "mxmg8emfic5gz",
+      "invoice": "INV-1004",
+      "date": "2026-08-16",
+      "createdAt": "2026-12-13T23:02:29.127Z",
+      "customerId": "mxmfl77pq53kf",
+      "productId": "p1",
+      "qty": 10,
+      "rate": 1800,
+      "total": 18000,
+      "paid": 18000,
+      "initialPaid": 18000,
+      "advanceApplied": 0,
+      "advanceApplications": [],
+      "due": "",
+      "status": "Paid"
+    },
+    {
+      "id": "mxmgatws7dqcl",
+      "invoice": "INV-1005",
+      "date": "2026-11-06",
+      "createdAt": "2026-12-13T23:04:22.252Z",
+      "customerId": "mxmfl77pq53kf",
+      "productId": "p1",
+      "qty": 3,
+      "rate": 1800,
+      "total": 5400,
+      "paid": 5400,
+      "initialPaid": 5400,
+      "advanceApplied": 0,
+      "advanceApplications": [],
+      "due": "",
+      "status": "Paid"
+    },
+    {
+      "id": "mxmgcxq1bg4xp",
+      "invoice": "INV-1006",
+      "date": "2026-11-10",
+      "createdAt": "2026-12-13T23:06:00.505Z",
+      "customerId": "mxmfma3ojuwf0",
+      "productId": "p1",
+      "qty": 2,
+      "rate": 2000,
+      "total": 4000,
+      "paid": 0,
+      "initialPaid": 0,
+      "advanceApplied": 0,
+      "advanceApplications": [],
+      "due": "",
+      "status": "Partial"
+    },
+    {
+      "id": "mxmgdhb0xxc98",
+      "invoice": "INV-1007",
+      "date": "2026-11-18",
+      "createdAt": "2026-12-13T23:06:25.884Z",
+      "customerId": "mxmfnl1tsiacj",
+      "productId": "p1",
+      "qty": 1,
+      "rate": 2000,
+      "total": 2000,
+      "paid": 0,
+      "initialPaid": 0,
+      "advanceApplied": 0,
+      "advanceApplications": [],
+      "due": "",
+      "status": "Partial"
+    },
+    {
+      "id": "mxmge821lx4wr",
+      "invoice": "INV-1008",
+      "date": "2026-10-02",
+      "createdAt": "2026-12-13T23:07:00.553Z",
+      "customerId": "mxmfpeqvqdwvq",
+      "productId": "p1",
+      "qty": 1,
+      "rate": 2000,
+      "total": 2000,
+      "paid": 0,
+      "initialPaid": 0,
+      "advanceApplied": 0,
+      "advanceApplications": [],
+      "due": "",
+      "status": "Partial"
+    },
+    {
+      "id": "mxmgf69crz6po",
+      "invoice": "INV-1009",
+      "date": "2026-11-11",
+      "createdAt": "2026-12-13T23:07:44.880Z",
+      "customerId": "mxmfpkypef7pc",
+      "productId": "p1",
+      "qty": 1,
+      "rate": 2000,
+      "total": 2000,
+      "paid": 2000,
+      "initialPaid": 2000,
+      "advanceApplied": 0,
+      "advanceApplications": [],
+      "due": "",
+      "status": "Paid"
+    },
+    {
+      "id": "mxmgfpqqf3v5p",
+      "invoice": "INV-1010",
+      "date": "2026-11-25",
+      "createdAt": "2026-12-13T23:08:10.130Z",
+      "customerId": "mxmfpkypef7pc",
+      "productId": "p1",
+      "qty": 1,
+      "rate": 2000,
+      "total": 2000,
+      "paid": 2000,
+      "initialPaid": 2000,
+      "advanceApplied": 0,
+      "advanceApplications": [],
+      "due": "",
+      "status": "Paid"
+    },
+    {
+      "id": "mxmgg3uxlq9t1",
+      "invoice": "INV-1011",
+      "date": "2026-11-18",
+      "createdAt": "2026-12-13T23:08:28.425Z",
+      "customerId": "mxmfpu36r1uv6",
+      "productId": "p1",
+      "qty": 1,
+      "rate": 2000,
+      "total": 2000,
+      "paid": 2000,
+      "initialPaid": 0,
+      "advanceApplied": 0,
+      "advanceApplications": [],
+      "due": "",
+      "status": "Paid"
+    },
+    {
+      "id": "mxmgh0hl92mbx",
+      "invoice": "INV-1012",
+      "date": "2026-11-02",
+      "createdAt": "2026-12-13T23:09:10.713Z",
+      "customerId": "mxmfqqt9bdvwb",
+      "productId": "p1",
+      "qty": 15,
+      "rate": 2000,
+      "total": 30000,
+      "paid": 0,
+      "initialPaid": 0,
+      "advanceApplied": 0,
+      "advanceApplications": [],
+      "due": "",
+      "status": "Partial"
+    },
+    {
+      "id": "mxmgi48pqa9bf",
+      "invoice": "INV-1013",
+      "date": "2026-11-04",
+      "createdAt": "2026-12-13T23:10:02.233Z",
+      "customerId": "mxmfs36nvp3r5",
+      "productId": "p1",
+      "qty": 10,
+      "rate": 2000,
+      "total": 20000,
+      "paid": 20000,
+      "initialPaid": 20000,
+      "advanceApplied": 0,
+      "advanceApplications": [],
+      "due": "",
+      "status": "Paid"
+    },
+    {
+      "id": "mxmgirhizgtvr",
+      "invoice": "INV-1014",
+      "date": "2026-11-18",
+      "createdAt": "2026-12-13T23:10:32.358Z",
+      "customerId": "mxmftlyo9a8tm",
+      "productId": "p1",
+      "qty": 2,
+      "rate": 1800,
+      "total": 3600,
+      "paid": 0,
+      "initialPaid": 0,
+      "advanceApplied": 0,
+      "advanceApplications": [],
+      "due": "",
+      "status": "Partial"
+    },
+    {
+      "id": "mxmgj6fnzsvmg",
+      "invoice": "INV-1015",
+      "date": "2026-11-10",
+      "createdAt": "2026-12-13T23:10:51.731Z",
+      "customerId": "mxmfuezmjvrge",
+      "productId": "p1",
+      "qty": 2,
+      "rate": 2000,
+      "total": 4000,
+      "paid": 0,
+      "initialPaid": 0,
+      "advanceApplied": 0,
+      "advanceApplications": [],
+      "due": "",
+      "status": "Partial"
+    },
+    {
+      "id": "mxmgjlmt31waa",
+      "invoice": "INV-1016",
+      "date": "2026-11-16",
+      "createdAt": "2026-12-13T23:11:11.429Z",
+      "customerId": "mxmfv9o3y3qkc",
+      "productId": "p1",
+      "qty": 1,
+      "rate": 2000,
+      "total": 2000,
+      "paid": 0,
+      "initialPaid": 0,
+      "advanceApplied": 0,
+      "advanceApplications": [],
+      "due": "",
+      "status": "Partial"
+    },
+    {
+      "id": "mxmgkaxupc350",
+      "invoice": "INV-1017",
+      "date": "2026-12-03",
+      "createdAt": "2026-12-13T23:11:44.226Z",
+      "customerId": "mxmfwk547d3iq",
+      "productId": "p1",
+      "qty": 10,
+      "rate": 2000,
+      "total": 20000,
+      "paid": 20000,
+      "initialPaid": 20000,
+      "advanceApplied": 0,
+      "advanceApplications": [],
+      "due": "",
+      "status": "Paid"
+    },
+    {
+      "id": "mxmgl33cycttb",
+      "invoice": "INV-1018",
+      "date": "2026-11-24",
+      "createdAt": "2026-12-13T23:12:20.712Z",
+      "customerId": "mxmfxvqe5f94j",
+      "productId": "p1",
+      "qty": 1,
+      "rate": 2000,
+      "total": 2000,
+      "paid": 2000,
+      "initialPaid": 2000,
+      "advanceApplied": 0,
+      "advanceApplications": [],
+      "due": "",
+      "status": "Paid"
+    },
+    {
+      "id": "mxmgly9p7upas",
+      "invoice": "INV-1019",
+      "date": "2026-11-17",
+      "createdAt": "2026-12-13T23:13:01.117Z",
+      "customerId": "mxmfyyc05lht3",
+      "productId": "p1",
+      "qty": 2,
+      "rate": 2000,
+      "total": 4000,
+      "paid": 4000,
+      "initialPaid": 0,
+      "advanceApplied": 0,
+      "advanceApplications": [],
+      "due": "2026-12-10",
+      "status": "Paid"
+    },
+    {
+      "id": "mxmgmwjxb44ee",
+      "invoice": "INV-1020",
+      "date": "2026-12-08",
+      "createdAt": "2026-12-13T23:13:45.549Z",
+      "customerId": "mxmfzlwapbq8h",
+      "productId": "p1",
+      "qty": 1,
+      "rate": 1500,
+      "total": 1500,
+      "paid": 0,
+      "initialPaid": 0,
+      "advanceApplied": 0,
+      "advanceApplications": [],
+      "due": "",
+      "status": "Partial"
+    },
+    {
+      "id": "mxmgnk76xooef",
+      "invoice": "INV-1021",
+      "date": "2026-12-13",
+      "createdAt": "2026-12-13T23:14:16.194Z",
+      "customerId": "mxmg2zomuci1c",
+      "productId": "p1",
+      "qty": 2,
+      "rate": 2000,
+      "total": 4000,
+      "paid": 0,
+      "initialPaid": 0,
+      "advanceApplied": 0,
+      "advanceApplications": [],
+      "due": "",
+      "status": "Partial"
+    },
+    {
+      "id": "mxmh868njewxr",
+      "invoice": "INV-1022",
+      "date": "2026-11-18",
+      "createdAt": "2026-12-13T23:30:17.879Z",
+      "customerId": "mxmfnl1tsiacj",
+      "productId": "mxmh6zrh99spn",
+      "qty": 1,
+      "rate": 3000,
+      "total": 3000,
+      "paid": 0,
+      "initialPaid": 0,
+      "advanceApplied": 0,
+      "advanceApplications": [],
+      "due": "",
+      "status": "Partial",
+      "productName": "BOP"
+    },
+    {
+      "id": "mxng135lqbd5t",
+      "invoice": "INV-1023",
+      "date": "2026-12-14",
+      "createdAt": "2026-12-14T15:44:33.849Z",
+      "customerId": "mxnfzrtqko8kc",
+      "productId": "p1",
+      "productName": "Vermicompost",
+      "qty": 3,
+      "rate": 1700,
+      "total": 5100,
+      "paid": 0,
+      "initialPaid": 0,
+      "advanceApplied": 0,
+      "advanceApplications": [],
+      "due": "",
+      "status": "Partial"
+    },
+    {
+      "id": "mxosztd9b887h",
+      "invoice": "INV-1024",
+      "date": "2026-12-15",
+      "createdAt": "2026-12-15T14:35:15.693Z",
+      "customerId": "mxosz6ydqkkvv",
+      "productId": "p1",
+      "productName": "Vermicompost",
+      "qty": 2,
+      "rate": 1900,
+      "total": 3800,
+      "paid": 3800,
+      "initialPaid": 3800,
+      "advanceApplied": 0,
+      "advanceApplications": [],
+      "due": "",
+      "status": "Paid"
+    }
+  ],
+  "payments": [],
+  "expenses": [
+    {
+      "id": "mxrpcknhpk7do",
+      "date": "2026-08-17",
+      "category": "Cow dung",
+      "description": "Cow Dung Purchase",
+      "amount": 11000
+    },
+    {
+      "id": "mxrpd8ml7p8eh",
+      "date": "2026-08-17",
+      "category": "Cow dung",
+      "description": "Cow Dung Purchase",
+      "amount": 11000
+    },
+    {
+      "id": "mxrpdx6fk1nk3",
+      "date": "2026-08-13",
+      "category": "Bed filling",
+      "description": "Bed Filling labour",
+      "amount": 3000
+    },
+    {
+      "id": "mxrpeis4zixz0",
+      "date": "2026-09-13",
+      "category": "Bed filling",
+      "description": "Bed Filling Labour",
+      "amount": 3500
+    },
+    {
+      "id": "mxrpg32s8rrrz",
+      "date": "2026-10-17",
+      "category": "Cow dung",
+      "description": "Cow Dung Purchases",
+      "amount": 22000
+    },
+    {
+      "id": "mxrpgrw5yfsb8",
+      "date": "2026-11-17",
+      "category": "Cow dung",
+      "description": "Cow Dung Purchase",
+      "amount": 16500
+    },
+    {
+      "id": "mxrpho5prco7y",
+      "date": "2026-11-20",
+      "category": "Bed filling",
+      "description": "Bed Filling Labour",
+      "amount": 6500
+    },
+    {
+      "id": "mxrpskld1am8e",
+      "date": "2026-07-17",
+      "category": "Packing",
+      "description": "Bag printing 1000",
+      "amount": 85000
+    },
+    {
+      "id": "mxrs86d3zcp5x",
+      "date": "2026-12-17",
+      "category": "Daily wages labour",
+      "description": "Ateeq work",
+      "amount": 2000
+    }
+  ],
+  "production": [
+    {
+      "id": "b1",
+      "bed": "Bed 01",
+      "start": "2026-09-13",
+      "worms": 30,
+      "status": "Active",
+      "harvestDate": "2026-10-30",
+      "layers": [
+        {
+          "id": "mxrvak4pqed1e",
+          "date": "2026-10-27",
+          "notes": "",
+          "final": false
+        },
+        {
+          "id": "mxrvb10gswhgb",
+          "date": "2026-11-17",
+          "notes": "",
+          "final": false
+        }
+      ],
+      "history": [],
+      "wormAdditions": [
+        {
+          "id": "mxrvf6ktjz9le",
+          "date": "2026-09-13",
+          "kg": 30,
+          "notes": ""
+        }
+      ],
+      "wormsAddedDate": "2026-09-13"
+    },
+    {
+      "id": "b2",
+      "bed": "Bed 02",
+      "start": "2026-10-01",
+      "worms": 30,
+      "status": "Active",
+      "harvestDate": "2026-11-25",
+      "layers": [
+        {
+          "id": "mxrvbi5f8tq3y",
+          "date": "2026-10-27",
+          "notes": "",
+          "final": false
+        },
+        {
+          "id": "mxrvbm9jcdaye",
+          "date": "2026-11-17",
+          "notes": "",
+          "final": false
+        }
+      ],
+      "history": [],
+      "wormAdditions": [
+        {
+          "id": "mxrvfheldwk52",
+          "date": "2026-09-13",
+          "kg": 30,
+          "notes": ""
+        }
+      ],
+      "wormsAddedDate": "2026-09-13"
+    },
+    {
+      "id": "mxktbo0syn377",
+      "bed": "Bed 03",
+      "start": "2026-12-12",
+      "worms": 30,
+      "status": "Active",
+      "harvestDate": "2027-02-18",
+      "layers": [
+        {
+          "id": "mxrvbtg2rtq44",
+          "date": "2026-10-27",
+          "notes": "",
+          "final": false
+        },
+        {
+          "id": "mxrvbybfwjdiv",
+          "date": "2026-11-17",
+          "notes": "",
+          "final": false
+        }
+      ],
+      "history": [],
+      "wormAdditions": [
+        {
+          "id": "mxrvfxtlxm0q4",
+          "date": "2026-09-13",
+          "kg": 30,
+          "notes": ""
+        }
+      ],
+      "wormsAddedDate": "2026-09-13"
+    },
+    {
+      "id": "mxruqrbw2qcsy",
+      "bed": "Bed 04",
+      "start": "2026-09-13",
+      "worms": 30,
+      "harvestDate": "2026-11-12",
+      "status": "Active",
+      "layers": [
+        {
+          "id": "mxrvc5c7smn80",
+          "date": "2026-10-27",
+          "notes": "",
+          "final": false
+        },
+        {
+          "id": "mxrvcdt8kzyrr",
+          "date": "2026-11-17",
+          "notes": "",
+          "final": false
+        }
+      ],
+      "history": [],
+      "wormAdditions": [
+        {
+          "id": "mxrvg8bgod8xt",
+          "date": "2026-09-13",
+          "kg": 30,
+          "notes": ""
+        }
+      ],
+      "wormsAddedDate": "2026-09-13"
+    },
+    {
+      "id": "mxrurdnwtth19",
+      "bed": "Bed 05",
+      "start": "2026-08-13",
+      "worms": 30,
+      "harvestDate": "2026-10-12",
+      "status": "Empty",
+      "layers": [],
+      "history": [],
+      "wormAdditions": []
+    },
+    {
+      "id": "mxrurklit645b",
+      "bed": "Bed 06",
+      "start": "2026-08-13",
+      "worms": 30,
+      "harvestDate": "2026-10-12",
+      "status": "Empty",
+      "layers": [],
+      "history": [],
+      "wormAdditions": []
+    },
+    {
+      "id": "mxrurs5mth1gc",
+      "bed": "Bed 07",
+      "start": "2026-08-13",
+      "worms": 30,
+      "harvestDate": "2026-10-12",
+      "status": "Empty",
+      "layers": [],
+      "history": [],
+      "wormAdditions": []
+    },
+    {
+      "id": "mxrus4aur49ie",
+      "bed": "Bed 08",
+      "start": "2026-08-13",
+      "worms": 30,
+      "harvestDate": "2026-10-12",
+      "status": "Empty",
+      "layers": [],
+      "history": [],
+      "wormAdditions": []
+    },
+    {
+      "id": "mxrusauq1bd4l",
+      "bed": "Bed 09",
+      "start": "2026-08-13",
+      "worms": 30,
+      "harvestDate": "2026-10-12",
+      "status": "Empty",
+      "layers": [],
+      "history": [],
+      "wormAdditions": []
+    },
+    {
+      "id": "mxrush1ffj3fq",
+      "bed": "Bed 10",
+      "start": "2026-08-13",
+      "worms": 30,
+      "harvestDate": "2026-10-12",
+      "status": "Empty",
+      "layers": [],
+      "history": [],
+      "wormAdditions": []
+    },
+    {
+      "id": "mxrusy1d4qd5v",
+      "bed": "Bed 11",
+      "start": "2026-11-20",
+      "worms": 30,
+      "harvestDate": "2026-01-19",
+      "status": "Active",
+      "layers": [],
+      "history": [],
+      "wormAdditions": [
+        {
+          "id": "mxrvgiow142z0",
+          "date": "2026-11-20",
+          "kg": 30,
+          "notes": ""
+        }
+      ],
+      "wormsAddedDate": "2026-11-20"
+    },
+    {
+      "id": "mxrut3dno95y1",
+      "bed": "Bed 12",
+      "start": "2026-11-20",
+      "worms": 30,
+      "harvestDate": "2027-01-19",
+      "status": "Active",
+      "layers": [],
+      "history": [],
+      "wormAdditions": [
+        {
+          "id": "mxrvgue1hgu3w",
+          "date": "2026-11-20",
+          "kg": 30,
+          "notes": ""
+        }
+      ],
+      "wormsAddedDate": "2026-11-20"
+    },
+    {
+      "id": "mxrutafcq9x3i",
+      "bed": "Bed 13",
+      "start": "2026-11-20",
+      "worms": 30,
+      "harvestDate": "2027-01-19",
+      "status": "Active",
+      "layers": [],
+      "history": [],
+      "wormAdditions": [
+        {
+          "id": "mxrvh2qzdecih",
+          "date": "2026-11-20",
+          "kg": 30,
+          "notes": ""
+        }
+      ],
+      "wormsAddedDate": "2026-11-20"
+    },
+    {
+      "id": "mxrutev7jywci",
+      "bed": "Bed 14",
+      "start": "2026-11-20",
+      "worms": 30,
+      "harvestDate": "2027-01-19",
+      "status": "Active",
+      "layers": [],
+      "history": [],
+      "wormAdditions": [
+        {
+          "id": "mxrvhdl6dhjj4",
+          "date": "2026-11-20",
+          "kg": 30,
+          "notes": ""
+        }
+      ],
+      "wormsAddedDate": "2026-11-20"
+    },
+    {
+      "id": "mxrutj2apggim",
+      "bed": "Bed 15",
+      "start": "2026-11-20",
+      "worms": 30,
+      "harvestDate": "2027-01-19",
+      "status": "Active",
+      "layers": [],
+      "history": [],
+      "wormAdditions": [
+        {
+          "id": "mxrvhkoinif3x",
+          "date": "2026-11-20",
+          "kg": 30,
+          "notes": ""
+        }
+      ],
+      "wormsAddedDate": "2026-11-20"
+    },
+    {
+      "id": "mxrutnkmurgju",
+      "bed": "Bed 16",
+      "start": "2026-11-20",
+      "worms": 30,
+      "harvestDate": "2027-01-19",
+      "status": "Active",
+      "layers": [],
+      "history": [],
+      "wormAdditions": [
+        {
+          "id": "mxrvi8vs6h16t",
+          "date": "2026-11-20",
+          "kg": 30,
+          "notes": ""
+        }
+      ],
+      "wormsAddedDate": "2026-11-20"
+    },
+    {
+      "id": "mxrutr0w33hva",
+      "bed": "Bed 17",
+      "start": "2026-11-20",
+      "worms": 30,
+      "harvestDate": "2027-01-19",
+      "status": "Active",
+      "layers": [],
+      "history": [],
+      "wormAdditions": [
+        {
+          "id": "mxrvilbnr3dce",
+          "date": "2026-11-20",
+          "kg": 30,
+          "notes": ""
+        }
+      ],
+      "wormsAddedDate": "2026-11-20"
+    },
+    {
+      "id": "mxrutxcwz8xcs",
+      "bed": "Bed 18",
+      "start": "2026-09-13",
+      "worms": 30,
+      "harvestDate": "2027-01-01",
+      "status": "Active",
+      "layers": [
+        {
+          "id": "mxrvnigvu1a97",
+          "date": "2026-10-20",
+          "notes": "",
+          "final": false
+        },
+        {
+          "id": "mxrvnscm64eoo",
+          "date": "2026-11-20",
+          "notes": "",
+          "final": false
+        }
+      ],
+      "history": [],
+      "wormAdditions": [
+        {
+          "id": "mxrviyk16u9sf",
+          "date": "2026-09-13",
+          "kg": 30,
+          "notes": ""
+        }
+      ],
+      "wormsAddedDate": "2026-09-13"
+    },
+    {
+      "id": "mxruu42qeq4m3",
+      "bed": "Bed 19",
+      "start": "2026-09-13",
+      "worms": 30,
+      "harvestDate": "2026-11-12",
+      "status": "Active",
+      "layers": [
+        {
+          "id": "mxrvo04kkvgxe",
+          "date": "2026-10-20",
+          "notes": "",
+          "final": false
+        },
+        {
+          "id": "mxrvo66rqkgjw",
+          "date": "2026-11-20",
+          "notes": "",
+          "final": false
+        }
+      ],
+      "history": [],
+      "wormAdditions": [
+        {
+          "id": "mxrvj8s2sajvb",
+          "date": "2026-09-13",
+          "kg": 30,
+          "notes": ""
+        }
+      ],
+      "wormsAddedDate": "2026-09-13"
+    },
+    {
+      "id": "mxruu8nhr7fop",
+      "bed": "Bed 20",
+      "start": "2026-09-13",
+      "worms": 30,
+      "harvestDate": "2026-11-12",
+      "status": "Active",
+      "layers": [
+        {
+          "id": "mxrvocskt6pvz",
+          "date": "2026-10-20",
+          "notes": "",
+          "final": false
+        },
+        {
+          "id": "mxrvogy66gh5z",
+          "date": "2026-11-20",
+          "notes": "",
+          "final": false
+        }
+      ],
+      "history": [],
+      "wormAdditions": [
+        {
+          "id": "mxrvjimsv4nl5",
+          "date": "2026-09-13",
+          "kg": 30,
+          "notes": ""
+        }
+      ],
+      "wormsAddedDate": "2026-09-13"
+    },
+    {
+      "id": "mxruv2cnef1we",
+      "bed": "Bed 21",
+      "start": "2026-11-20",
+      "worms": 30,
+      "harvestDate": "2027-01-19",
+      "status": "Empty",
+      "layers": [],
+      "history": [],
+      "wormAdditions": []
+    },
+    {
+      "id": "mxruv63st3647",
+      "bed": "Bed 22",
+      "start": "2026-11-20",
+      "worms": 30,
+      "harvestDate": "2027-01-19",
+      "status": "Empty",
+      "layers": [],
+      "history": [],
+      "wormAdditions": []
+    },
+    {
+      "id": "mxruv9nqzxkxy",
+      "bed": "Bed 23",
+      "start": "2026-11-20",
+      "worms": 30,
+      "harvestDate": "2027-01-19",
+      "status": "Empty",
+      "layers": [],
+      "history": [],
+      "wormAdditions": []
+    },
+    {
+      "id": "mxruvcqflqjgg",
+      "bed": "Bed 24",
+      "start": "2026-11-20",
+      "worms": 30,
+      "harvestDate": "2027-01-19",
+      "status": "Empty",
+      "layers": [],
+      "history": [],
+      "wormAdditions": []
+    },
+    {
+      "id": "mxruvgmv3xldg",
+      "bed": "Bed 25",
+      "start": "2026-11-20",
+      "worms": 30,
+      "harvestDate": "2027-01-19",
+      "status": "Empty",
+      "layers": [],
+      "history": [],
+      "wormAdditions": []
+    },
+    {
+      "id": "mxruvkopf7it0",
+      "bed": "Bed 26",
+      "start": "2026-11-20",
+      "worms": 0,
+      "harvestDate": "2027-01-19",
+      "status": "Filled",
+      "layers": [],
+      "history": [],
+      "wormAdditions": []
+    },
+    {
+      "id": "mxruvnp1zdw0x",
+      "bed": "Bed 27",
+      "start": "2026-11-20",
+      "worms": 0,
+      "harvestDate": "2027-01-19",
+      "status": "Filled",
+      "layers": [],
+      "history": [],
+      "wormAdditions": []
+    },
+    {
+      "id": "mxruvrbu4inpz",
+      "bed": "Bed 28",
+      "start": "2026-11-20",
+      "worms": 0,
+      "harvestDate": "2027-01-19",
+      "status": "Filled",
+      "layers": [],
+      "history": [],
+      "wormAdditions": []
+    },
+    {
+      "id": "mxruvx34o5mh0",
+      "bed": "Bed 29",
+      "start": "2026-11-20",
+      "worms": 0,
+      "harvestDate": "2027-01-19",
+      "status": "Filled",
+      "layers": [],
+      "history": [],
+      "wormAdditions": []
+    },
+    {
+      "id": "mxruw0buwrunl",
+      "bed": "Bed 30",
+      "start": "2026-11-20",
+      "worms": 30,
+      "harvestDate": "2027-01-19",
+      "status": "Active",
+      "layers": [],
+      "history": [],
+      "wormAdditions": [
+        {
+          "id": "mxrvk84dml9ls",
+          "date": "2026-11-20",
+          "kg": 30,
+          "notes": ""
+        }
+      ],
+      "wormsAddedDate": "2026-11-20"
+    },
+    {
+      "id": "mxruw3m5zr7ic",
+      "bed": "Bed 31",
+      "start": "2026-11-20",
+      "worms": 30,
+      "harvestDate": "2027-01-19",
+      "status": "Active",
+      "layers": [],
+      "history": [],
+      "wormAdditions": [
+        {
+          "id": "mxrvkflcipjj0",
+          "date": "2026-11-20",
+          "kg": 30,
+          "notes": ""
+        }
+      ],
+      "wormsAddedDate": "2026-11-20"
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "sp1",
+      "name": "Sajad",
+      "phone": "03186872388",
+      "material": "Cow dung Supplier"
+    }
+  ],
+  "customerAdvances": [
+    {
+      "id": "mxmbkby02vgqq",
+      "customerId": "mxktctykqbfnl",
+      "amount": 20000,
+      "date": "2026-12-13",
+      "note": "",
+      "remaining": 0
+    },
+    {
+      "id": "mxmcg3qf71rw5",
+      "customerId": "c2",
+      "amount": 30000,
+      "date": "2026-12-13",
+      "note": "",
+      "remaining": 0
+    },
+    {
+      "id": "mxmcnow78v9yl",
+      "customerId": "c2",
+      "amount": 50000,
+      "date": "2026-12-13",
+      "note": "",
+      "remaining": 0
+    },
+    {
+      "id": "mxmcsbl4hpf2m",
+      "customerId": "c2",
+      "amount": 50000,
+      "date": "2026-12-13",
+      "note": "",
+      "remaining": 0
+    },
+    {
+      "id": "mxmd14xy8yghv",
+      "customerId": "mxktctykqbfnl",
+      "amount": 100000,
+      "date": "2026-12-13",
+      "note": "",
+      "remaining": 0
+    },
+    {
+      "id": "mxmd8228r4xv2",
+      "customerId": "c2",
+      "amount": 40000,
+      "remaining": 0,
+      "date": "2026-12-13",
+      "note": ""
+    },
+    {
+      "id": "mxmdikc3y8dw3",
+      "customerId": "c2",
+      "amount": 50000,
+      "remaining": 0,
+      "date": "2026-12-13",
+      "note": "",
+      "createdAt": "2026-12-13T21:46:24.243Z"
+    },
+    {
+      "id": "mxmdtgs3r9gzu",
+      "customerId": "c2",
+      "amount": 50000,
+      "remaining": 0,
+      "date": "2026-12-09",
+      "note": "",
+      "createdAt": "2026-12-13T21:54:52.851Z"
+    },
+    {
+      "id": "mxmdvw5hpebgq",
+      "customerId": "mxmdv7p8cb3u2",
+      "amount": 10000,
+      "remaining": 0,
+      "date": "2026-12-01",
+      "note": "Cash",
+      "createdAt": "2026-12-13T21:56:46.085Z"
+    },
+    {
+      "id": "mxmdwyjefm3as",
+      "customerId": "mxmdv7p8cb3u2",
+      "amount": 60000,
+      "remaining": 0,
+      "date": "2026-12-12",
+      "note": "",
+      "createdAt": "2026-12-13T21:57:35.834Z"
+    },
+    {
+      "id": "mxmdxwgek7q0r",
+      "customerId": "mxmdv7p8cb3u2",
+      "amount": 100000,
+      "remaining": 0,
+      "date": "2026-12-13",
+      "note": "",
+      "createdAt": "2026-12-13T21:58:19.790Z"
+    }
+  ],
+  "customerReceipts": [
+    {
+      "id": "mxmbkby0yj0zi",
+      "customerId": "mxktctykqbfnl",
+      "amount": 20000,
+      "date": "2026-12-13",
+      "note": ""
+    },
+    {
+      "id": "mxmcg3qfisk0u",
+      "customerId": "c2",
+      "amount": 50000,
+      "date": "2026-12-13",
+      "note": ""
+    },
+    {
+      "id": "mxmcnow7y05r7",
+      "customerId": "c2",
+      "amount": 50000,
+      "date": "2026-12-13",
+      "note": ""
+    },
+    {
+      "id": "mxmcsbl4ectst",
+      "customerId": "c2",
+      "amount": 50000,
+      "date": "2026-12-13",
+      "note": ""
+    },
+    {
+      "id": "mxmd14xy420r4",
+      "customerId": "mxktctykqbfnl",
+      "amount": 100000,
+      "date": "2026-12-13",
+      "note": ""
+    },
+    {
+      "id": "mxmd8228372jn",
+      "customerId": "c2",
+      "amount": 40000,
+      "date": "2026-12-13",
+      "note": "",
+      "allocations": [],
+      "advanceAdded": 40000
+    },
+    {
+      "id": "mxmday7yns6io",
+      "customerId": "c2",
+      "amount": 20000,
+      "date": "2026-12-13",
+      "note": "",
+      "allocations": [
+        {
+          "saleId": "mxmdagyeekdjk",
+          "invoice": "INV-1020",
+          "amount": 20000,
+          "remaining": 0
+        }
+      ],
+      "advanceAdded": 0
+    },
+    {
+      "id": "mxmdikc3vuk32",
+      "customerId": "c2",
+      "amount": 50000,
+      "date": "2026-12-13",
+      "note": "",
+      "allocations": [],
+      "advanceAdded": 50000,
+      "advanceIds": [
+        "mxmdikc3y8dw3"
+      ],
+      "createdAt": "2026-12-13T21:46:24.243Z"
+    },
+    {
+      "id": "mxmdtgs365xf8",
+      "customerId": "c2",
+      "amount": 50000,
+      "date": "2026-12-09",
+      "note": "",
+      "allocations": [],
+      "advanceAdded": 50000,
+      "advanceIds": [
+        "mxmdtgs3r9gzu"
+      ],
+      "createdAt": "2026-12-13T21:54:52.851Z"
+    },
+    {
+      "id": "mxmdvw5hijv8c",
+      "customerId": "mxmdv7p8cb3u2",
+      "amount": 10000,
+      "date": "2026-12-01",
+      "note": "Cash",
+      "allocations": [],
+      "advanceAdded": 10000,
+      "advanceIds": [
+        "mxmdvw5hpebgq"
+      ],
+      "createdAt": "2026-12-13T21:56:46.085Z"
+    },
+    {
+      "id": "mxmdwyjez07ao",
+      "customerId": "mxmdv7p8cb3u2",
+      "amount": 60000,
+      "date": "2026-12-12",
+      "note": "",
+      "allocations": [],
+      "advanceAdded": 60000,
+      "advanceIds": [
+        "mxmdwyjefm3as"
+      ],
+      "createdAt": "2026-12-13T21:57:35.834Z"
+    },
+    {
+      "id": "mxmdxwger1zik",
+      "customerId": "mxmdv7p8cb3u2",
+      "amount": 100000,
+      "date": "2026-12-13",
+      "note": "",
+      "allocations": [],
+      "advanceAdded": 100000,
+      "advanceIds": [
+        "mxmdxwgek7q0r"
+      ],
+      "createdAt": "2026-12-13T21:58:19.790Z"
+    },
+    {
+      "id": "mxmed11gt1odu",
+      "customerId": "c1",
+      "amount": 31000,
+      "date": "2026-12-13",
+      "note": "",
+      "allocations": [
+        {
+          "saleId": "s1",
+          "invoice": "INV-1001",
+          "amount": 15000,
+          "remaining": 0
+        },
+        {
+          "saleId": "mxm6pienywm07",
+          "invoice": "INV-1004",
+          "amount": 2000,
+          "remaining": 0
+        },
+        {
+          "saleId": "mxm6pkp0ligrm",
+          "invoice": "INV-1005",
+          "amount": 2000,
+          "remaining": 0
+        },
+        {
+          "saleId": "mxm6pm0kl4sd7",
+          "invoice": "INV-1006",
+          "amount": 2000,
+          "remaining": 0
+        },
+        {
+          "saleId": "mxm6unzunnofi",
+          "invoice": "INV-1007",
+          "amount": 2000,
+          "remaining": 0
+        },
+        {
+          "saleId": "mxm6upeztdbmz",
+          "invoice": "INV-1008",
+          "amount": 2000,
+          "remaining": 0
+        },
+        {
+          "saleId": "mxm6uqp22rlb6",
+          "invoice": "INV-1009",
+          "amount": 2000,
+          "remaining": 0
+        },
+        {
+          "saleId": "mxm6urxa2by59",
+          "invoice": "INV-1010",
+          "amount": 2000,
+          "remaining": 0
+        },
+        {
+          "saleId": "mxm6ut4i344ag",
+          "invoice": "INV-1011",
+          "amount": 2000,
+          "remaining": 0
+        }
+      ],
+      "advanceAdded": 0,
+      "advanceIds": [],
+      "createdAt": "2026-12-13T22:10:05.572Z"
+    },
+    {
+      "id": "mxmgoxtae3n2h",
+      "customerId": "mxmfyyc05lht3",
+      "amount": 4000,
+      "date": "2026-12-10",
+      "note": "Cash",
+      "allocations": [
+        {
+          "saleId": "mxmgly9p7upas",
+          "invoice": "INV-1019",
+          "amount": 4000,
+          "remaining": 0
+        }
+      ],
+      "advanceAdded": 0,
+      "advanceIds": [],
+      "createdAt": "2026-12-13T23:15:20.494Z"
+    },
+    {
+      "id": "mxnft3xuq0pjf",
+      "customerId": "mxmfpu36r1uv6",
+      "amount": 2000,
+      "date": "2026-12-07",
+      "note": "Cash",
+      "allocations": [
+        {
+          "saleId": "mxmgg3uxlq9t1",
+          "invoice": "INV-1011",
+          "amount": 2000,
+          "remaining": 0
+        }
+      ],
+      "advanceAdded": 0,
+      "advanceIds": [],
+      "createdAt": "2026-12-14T15:38:21.621Z"
+    }
+  ],
+  "customerAdvanceReturns": [
+    {
+      "id": "mxmeav2razfyg",
+      "customerId": "mxktctykqbfnl",
+      "amount": 50000,
+      "date": "2026-12-13",
+      "note": "Advance returned to customer",
+      "applications": [
+        {
+          "advanceId": "mxmd14xy8yghv",
+          "amount": 50000
+        }
+      ],
+      "createdAt": "2026-12-13T22:08:24.531Z"
+    },
+    {
+      "id": "mxmegj4eupdi0",
+      "customerId": "mxktctykqbfnl",
+      "amount": 50000,
+      "date": "2026-12-13",
+      "note": "Advance wapis kar diya hai customer k kehny py",
+      "applications": [
+        {
+          "advanceId": "mxmd14xy8yghv",
+          "amount": 50000
+        }
+      ],
+      "createdAt": "2026-12-13T22:12:48.974Z"
+    }
+  ],
+  "employees": [
+    {
+      "id": "mxrqssiiou3kp",
+      "name": "Muhammad Ayub",
+      "monthlySalary": 20000,
+      "joinDate": "2025-08-01",
+      "salaryHistory": [
+        {
+          "effectiveFrom": "2025-08",
+          "amount": 18000
+        },
+        {
+          "effectiveFrom": "2026-01",
+          "amount": 20000
+        }
+      ]
+    }
+  ],
+  "salaryPayments": [
+    {
+      "id": "mxrqtodxjijou",
+      "employeeId": "mxrqssiiou3kp",
+      "date": "2025-07-01",
+      "amount": 210000,
+      "note": "Advance Payment"
+    },
+    {
+      "id": "mxrqxgutslkvm",
+      "employeeId": "mxrqssiiou3kp",
+      "date": "2025-07-31",
+      "amount": 24000,
+      "note": "July Month Salary"
+    },
+    {
+      "id": "mxrqym11c0zkp",
+      "employeeId": "mxrqssiiou3kp",
+      "date": "2025-08-31",
+      "amount": 33500,
+      "note": "August Month Salary"
+    },
+    {
+      "id": "mxrr2luhzmhiw",
+      "employeeId": "mxrqssiiou3kp",
+      "date": "2025-09-30",
+      "amount": 24300,
+      "note": "September Month Salary"
+    },
+    {
+      "id": "mxrrehg17dl47",
+      "employeeId": "mxrqssiiou3kp",
+      "date": "2025-10-31",
+      "amount": 25000,
+      "note": "October Month Salary"
+    },
+    {
+      "id": "mxrrfkvkds8w6",
+      "employeeId": "mxrqssiiou3kp",
+      "date": "2024-11-30",
+      "amount": 30665,
+      "note": "November Month Salary"
+    },
+    {
+      "id": "mxrri2yq6y21q",
+      "employeeId": "mxrqssiiou3kp",
+      "date": "2025-12-31",
+      "amount": 28000,
+      "note": "December Month Salary"
+    },
+    {
+      "id": "mxrrl9gf7hf2i",
+      "employeeId": "mxrqssiiou3kp",
+      "date": "2026-01-31",
+      "amount": 28000,
+      "note": "January Month Salary"
+    },
+    {
+      "id": "mxrrluwaatuqg",
+      "employeeId": "mxrqssiiou3kp",
+      "date": "2026-02-28",
+      "amount": 26000,
+      "note": "Febuary Month Salary"
+    },
+    {
+      "id": "mxrrmb43drmhb",
+      "employeeId": "mxrqssiiou3kp",
+      "date": "2026-03-31",
+      "amount": 24000,
+      "note": "March Month Salary"
+    },
+    {
+      "id": "mxrronbj8262a",
+      "employeeId": "mxrqssiiou3kp",
+      "date": "2026-04-30",
+      "amount": 24000,
+      "note": "April Month Salary"
+    },
+    {
+      "id": "mxrrpx5t3dit2",
+      "employeeId": "mxrqssiiou3kp",
+      "date": "2026-05-31",
+      "amount": 30000,
+      "note": "May Month Salary"
+    },
+    {
+      "id": "mxrrr19i3mpuo",
+      "employeeId": "mxrqssiiou3kp",
+      "date": "2026-06-30",
+      "amount": 30000,
+      "note": "June Month Salary"
+    },
+    {
+      "id": "mxrrrf4e4nrpe",
+      "employeeId": "mxrqssiiou3kp",
+      "date": "2026-07-31",
+      "amount": 30500,
+      "note": "July Month Salary"
+    },
+    {
+      "id": "mxrrrwsu15izm",
+      "employeeId": "mxrqssiiou3kp",
+      "date": "2026-08-31",
+      "amount": 32000,
+      "note": "August Month Salary"
+    },
+    {
+      "id": "mxrrskzj2h16j",
+      "employeeId": "mxrqssiiou3kp",
+      "date": "2026-09-30",
+      "amount": 29960,
+      "note": "September Month Salary"
+    },
+    {
+      "id": "mxrrte50fe8sb",
+      "employeeId": "mxrqssiiou3kp",
+      "date": "2026-10-31",
+      "amount": 29810,
+      "note": "October Month Salary"
+    },
+    {
+      "id": "mxrrtvl5f7ht0",
+      "employeeId": "mxrqssiiou3kp",
+      "date": "2026-11-30",
+      "amount": 20000,
+      "note": "November Month Salary"
+    },
+    {
+      "id": "mxrrumlit0uj5",
+      "employeeId": "mxrqssiiou3kp",
+      "date": "2026-12-08",
+      "amount": 20000,
+      "note": "December Month Salary"
+    },
+    {
+      "id": "mxrrv2j9bgqjt",
+      "employeeId": "mxrqssiiou3kp",
+      "date": "2026-12-11",
+      "amount": 1000,
+      "note": "Payment"
+    },
+    {
+      "id": "mxrrveos5habf",
+      "employeeId": "mxrqssiiou3kp",
+      "date": "2026-12-14",
+      "amount": 1000,
+      "note": "Payment"
+    }
+  ],
+  "capitalInvestments": [
+    {
+      "id": "mxrp11pk9mxly",
+      "date": "2026-07-15",
+      "title": "Soil",
+      "description": "Necchy jo mitti daal k plot ko uncha kiya hai",
+      "amount": 302000
+    },
+    {
+      "id": "mxrp1x18abs0t",
+      "date": "2026-12-15",
+      "title": "Tubewell cost",
+      "description": "Tubewell or solar plates or us ka frame",
+      "amount": 300000
+    },
+    {
+      "id": "mxrp3o0pbu7nz",
+      "date": "2025-10-17",
+      "title": "Worms purchase",
+      "description": "Worms Purchases second time",
+      "amount": 360000
+    },
+    {
+      "id": "mxrp4x0hxebks",
+      "date": "2025-05-17",
+      "title": "Worms Purchase",
+      "description": "First time worms purchase",
+      "amount": 160000
+    }
+  ],
+  "otherExpenses": [],
+  "archivedEmployees": [],
+  "bedRecordsV2": true
+}
